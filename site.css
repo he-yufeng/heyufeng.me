@@ -747,3 +747,5 @@ a.hero-contact:hover strong { color: var(--ink); }
 @media print {
   .site-header { position: static; }
 }
+.company-mark.current-company { font-size: clamp(44px, 5vw, 72px); }
+.experience-feature + .experience-feature { border-top: 0; }
