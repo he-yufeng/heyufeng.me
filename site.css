@@ -30,7 +30,7 @@ nav { padding: 23px 0; border-bottom: 1px solid var(--rule); gap: 38px; font-siz
 .language-switcher a[aria-current] { color: var(--blue); font-weight: 650; }
 .nav-links a:hover { color: var(--blue); }
 header { display: grid; grid-template-columns: 56% 41%; align-items: center; justify-content: space-between; padding: 60px 0 54px; }
-.landscape { width: 96%; justify-self: end; color: var(--blue); }
+.ad-astra { width: 76%; justify-self: center; color: var(--blue); }
 h1, h2, h3, strong, b { color: var(--ink); font-weight: 580; }
 h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.1; letter-spacing: -.045em; }
 h1 { font-size: clamp(50px, 5.3vw, 70px); }
@@ -94,8 +94,8 @@ footer { padding: 24px 0 42px; border-top: 1px solid var(--rule); justify-conten
   .nav-links { order: 1; width: 100%; justify-content: space-between; gap: 0; font-size: clamp(11px, 3.2vw, 14px); }
   main:lang(zh) .nav-links { font-size: 15px; }
   header { display: block; padding: 36px 0; position: relative; }
-  .landscape { position: absolute; top: 25px; right: 0; width: 100px; }
-  .landscape text { font-size: 56px; }
+  .ad-astra { position: absolute; top: 35px; right: 0; width: 120px; }
+  .ad-astra path:first-child { stroke: currentColor; stroke-width: 1.5px; }
   .groups { grid-template-columns: 1fr; gap: 24px; }
   .repo { grid-template-columns: 28% 1fr auto; gap: 5px; }
   .repo small { grid-area: 1 / 2; }
@@ -104,8 +104,7 @@ footer { padding: 24px 0 42px; border-top: 1px solid var(--rule); justify-conten
 }
 @media (max-width: 540px) {
   h1 { font-size: clamp(40px, 11.8vw, 52px); }
-  .landscape { width: clamp(72px, 21vw, 94px); top: 29px; }
-  .landscape text { font-size: 65px; }
+  .ad-astra { width: clamp(78px, 21vw, 104px); top: 36px; }
   .intro .role { font-size: 18px; margin-bottom: 16px; }
   h2 { font-size: 30px; }
   main:lang(zh) h2 { font-size: 26px; }
@@ -126,7 +125,7 @@ footer { padding: 24px 0 42px; border-top: 1px solid var(--rule); justify-conten
   .intro .role { font-size: 16px; }
 }
 @media print {
-  nav, footer, .landscape { display: none; }
+  nav, footer, .ad-astra { display: none; }
   header { display: block; padding: 12px 0; }
   section { padding: 12px 0; }
   article, .repo, .groups > div { break-inside: avoid; }
