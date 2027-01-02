@@ -72,6 +72,7 @@ article:last-child { padding-bottom: 0; }
 ul { list-style: disc; padding-left: 1.2em; }
 li::marker { color: var(--blue); }
 .date { display: block; margin-top: 5px; }
+.employment { color: var(--muted); font-size: 14px; white-space: nowrap; }
 article div p, article ul { margin-top: 5px; }
 .honors { border-top: 1px solid var(--rule); padding-top: 22px; }
 .honors li + li { margin-top: 5px; }
